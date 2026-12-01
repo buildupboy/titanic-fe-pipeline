@@ -1,0 +1,67 @@
+{
+  "features": [
+    "Age",
+    "AgeGroup",
+    "Pclass",
+    "SibSp",
+    "Fare",
+    "FamilySize",
+    "FarePerPerson",
+    "HasCabin",
+    "Sex_female",
+    "Sex_male",
+    "Title_Mr",
+    "Deck_U"
+  ],
+  "shap_grouped": {
+    "Age": 0.1185000017285347,
+    "AgeGroup": 0.0,
+    "Deck": 0.08299999684095383,
+    "FamilySize": 0.04360000044107437,
+    "Fare": 0.09960000216960907,
+    "FarePerPerson": 0.11909999698400497,
+    "HasCabin": 0.018699999898672104,
+    "Pclass": 0.09920000284910202,
+    "Sex": 0.16040000319480896,
+    "SibSp": 0.016499999910593033,
+    "Title": 0.24130000174045563
+  },
+  "perm": {
+    "Ticket": 0.0,
+    "Embarked": 0.0,
+    "Parch": 0.0052,
+    "Cabin": 0.0124,
+    "Fare": 0.0228,
+    "SibSp": 0.0247,
+    "Age": 0.0252,
+    "Pclass": 0.0347,
+    "Sex": 0.0582,
+    "Name": 0.1395
+  },
+  "shap_top": {
+    "Title_Mr": 0.24130000174045563,
+    "Sex_female": 0.16040000319480896,
+    "FarePerPerson": 0.11909999698400497,
+    "Age": 0.1185000017285347,
+    "Fare": 0.09960000216960907,
+    "Pclass": 0.09920000284910202,
+    "Deck_U": 0.08299999684095383,
+    "FamilySize": 0.04360000044107437,
+    "HasCabin": 0.018699999898672104,
+    "SibSp": 0.016499999910593033,
+    "AgeGroup": 0.0,
+    "Sex_male": 0.0
+  },
+  "waterfall": {
+    "high": [
+      "Rothes, the Countess. of (Lucy Noel Martha Dyer-Edwards)",
+      0.9963255524635315
+    ],
+    "low": [
+      "Tornquist, Mr. William Henry",
+      0.009870064444839954
+    ]
+  },
+  "best_name": "XGBoost",
+  "shap_model": "XGBoost"
+}

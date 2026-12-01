@@ -1,0 +1,4 @@
+FINAL_PREP: {'impute': 'title_median', 'age_by_title': True, 'encode': 'onehot', 'scale': 'standard', 'select': 'rf', 'k': 12}
+CV 기준 최고 모델: XGBoost
+[automl] {'방법': 'FLAML (원본 변수)', 'best_estimator': 'lgbm', 'cv_roc_auc': 0.8996666640279493, 'Accuracy': 0.7821229050279329, 'Precision': 0.8125, 'Recall': 0.5652173913043478, 'F1': 0.6666666666666666, 'ROC-AUC': 0.8264822134387352}
+[automl] {'방법': 'FLAML (+ 본 과제 특성 공학)', 'best_estimator': 'xgboost', 'cv_roc_auc': 0.8896850954687945, 'Accuracy': 0.8100558659217877, 'Precision': 0.8181818181818182, 'Recall': 0.6521739130434783, 'F1': 0.7258064516129032, 'ROC-AUC': 0.8509222661396575}

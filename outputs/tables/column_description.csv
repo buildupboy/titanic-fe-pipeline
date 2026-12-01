@@ -1,0 +1,13 @@
+﻿컬럼,유형,dtype,설명,결측 수,고유값 수
+PassengerId,식별자,int,승객 고유 번호 (모델 입력에서 제외),0,891
+Survived,타겟(이진),int,"생존 여부 (0 = 사망, 1 = 생존)",0,2
+Pclass,순서형 범주,int,"객실 등급 (1 = 1등석, 2 = 2등석, 3 = 3등석)",0,3
+Name,텍스트,str,승객 이름 (호칭 Title 추출에 사용),0,891
+Sex,명목형 범주,str,성별 (male / female),0,2
+Age,수치형,float,나이 (결측 존재),177,88
+SibSp,수치형(이산),int,함께 탑승한 형제자매·배우자 수,0,7
+Parch,수치형(이산),int,함께 탑승한 부모·자녀 수,0,7
+Ticket,텍스트,str,티켓 번호 (동일 티켓 그룹 크기 계산에 사용),0,681
+Fare,수치형,float,운임 (티켓 단위 요금),0,248
+Cabin,텍스트,str,"객실 번호 (결측 다수, Deck·HasCabin 추출에 사용)",687,147
+Embarked,명목형 범주,str,"탑승 항구 (C = Cherbourg, Q = Queenstown, S = Southampton)",2,3

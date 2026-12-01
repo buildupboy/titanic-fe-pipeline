@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+catboost_info/
+flaml.log
+outputs/tables/tuned_models.joblib
+report/report.html

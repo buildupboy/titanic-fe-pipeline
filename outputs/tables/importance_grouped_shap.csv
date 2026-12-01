@@ -1,0 +1,12 @@
+﻿,mean|SHAP| (원변수 합)
+Age,0.118549675
+AgeGroup,0.0
+Deck,0.08299297
+FamilySize,0.043600906
+Fare,0.09959992
+FarePerPerson,0.11910833
+HasCabin,0.018736927
+Pclass,0.099227846
+Sex,0.16042991
+SibSp,0.016451538
+Title,0.24130203

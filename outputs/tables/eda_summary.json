@@ -1,0 +1,93 @@
+{
+  "shape": [
+    891,
+    12
+  ],
+  "missing_pct": {
+    "Cabin": 77.1,
+    "Age": 19.87,
+    "Embarked": 0.22
+  },
+  "target_counts": {
+    "0": 549,
+    "1": 342
+  },
+  "target_pos_rate": 0.3838,
+  "skew": {
+    "Age": 0.39,
+    "SibSp": 3.7,
+    "Parch": 2.75,
+    "Fare": 4.79
+  },
+  "skew_log_fare": 0.39,
+  "outliers": {
+    "Age": 11,
+    "SibSp": 46,
+    "Parch": 213,
+    "Fare": 116
+  },
+  "fare_zero": 15,
+  "fare_max": 512.3292,
+  "corr_with_target": {
+    "Sex_female": 0.543,
+    "Pclass": -0.338,
+    "HasCabin": 0.317,
+    "Fare": 0.257,
+    "Parch": 0.082,
+    "Age": -0.077,
+    "SibSp": -0.035,
+    "FamilySize": 0.017
+  },
+  "rate_sex": {
+    "female": 0.742,
+    "male": 0.189
+  },
+  "rate_pclass": {
+    "1": 0.63,
+    "2": 0.473,
+    "3": 0.242
+  },
+  "rate_embarked": {
+    "C": 0.554,
+    "Q": 0.39,
+    "S": 0.337
+  },
+  "rate_title": {
+    "Master": 0.575,
+    "Miss": 0.703,
+    "Mr": 0.157,
+    "Mrs": 0.794,
+    "Rare": 0.348
+  },
+  "rate_family": {
+    "1": 0.304,
+    "2": 0.553,
+    "3": 0.578,
+    "4": 0.724,
+    "5": 0.2,
+    "6": 0.136,
+    "7": 0.333,
+    "8": 0.0,
+    "11": 0.0
+  },
+  "title_counts": {
+    "Mr": 517,
+    "Miss": 185,
+    "Mrs": 126,
+    "Master": 40,
+    "Rare": 23
+  },
+  "rate_hascabin": {
+    "0": 0.3,
+    "1": 0.667
+  },
+  "age_missing_survival": 0.294,
+  "age_present_survival": 0.406,
+  "age_median_by_title": {
+    "Master": 3.5,
+    "Miss": 21.0,
+    "Mr": 30.0,
+    "Mrs": 35.0,
+    "Rare": 48.5
+  }
+}
