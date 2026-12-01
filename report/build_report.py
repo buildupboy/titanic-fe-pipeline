@@ -13,11 +13,11 @@ OUT = ROOT / "report"
 
 # ▼ 제출 전 본인 정보로 수정
 STUDENT = {
-    "course": "빅데이터분석 [특성 공학 과제]",   # 표지 제목줄: 과목명 [과제명]
+    "course": "[과제3] 특성 공학(Feature Engineering)<br>파이프라인 구현 및 성능 비교 실험",   # 표지 제목줄
     "dept": "컴퓨터공학과",
-    "professor": "○○○ 교수님",
-    "sid": "22○○○○○",
-    "name": "○○○",
+    "professor": "천세진 교수님",
+    "sid": "2243453",
+    "name": "우동균",
     "date": "2026/12/01",
     "github": "https://github.com/buildupboy/titanic-fe-pipeline",
 }
@@ -193,15 +193,15 @@ ul { margin: 3px 0 6px 0; padding-left: 18px; } li { margin: 1px 0; }
 @page cover { margin: 20mm 30mm 15mm 30mm; @bottom-center { content: none; } }
 .cover { page: cover; position: relative; height: 261mm; font-family: 'Noto Serif CJK KR', serif; color: #000; }
 .cover .c-report { position: absolute; top: 20mm; left: 0; right: 0; text-align: center; font-size: 50pt; font-weight: 700; line-height: 1; letter-spacing: 0.22em; padding-left: 0.22em; }
-.cover .c-title { position: absolute; top: 47mm; left: 0; right: 0; text-align: center; font-size: 20pt; font-weight: 700; }
-.cover .c-emblem { position: absolute; top: 70mm; left: 38mm; width: 74mm; }
-.cover .c-info { position: absolute; top: 152mm; right: 0; width: 72mm; border: none; font-size: 15pt; font-weight: 700; margin: 0; }
+.cover .c-title { position: absolute; top: 44mm; line-height: 1.45; left: 0; right: 0; text-align: center; font-size: 20pt; font-weight: 700; }
+.cover .c-emblem { position: absolute; top: 76mm; left: 38mm; width: 74mm; }
+.cover .c-info { position: absolute; top: 158mm; right: 0; width: 72mm; border: none; font-size: 15pt; font-weight: 700; margin: 0; }
 .cover .c-info td { border: none; background: none !important; padding: 0; height: 11.6mm; }
 .cover .c-info td.lab { width: 20mm; text-align: left; }
 .cover .c-info td.val { text-align: right; }
 .cover .c-info .sp { display: flex; justify-content: space-between; width: 15mm; }
 .cover .c-info .sp i { font-style: normal; }
-.cover .c-logo { position: absolute; top: 228mm; left: 43mm; width: 64mm; }
+.cover .c-logo { position: absolute; top: 231mm; left: 43mm; width: 64mm; }
 .toc { page-break-before: always; font-family: 'Noto Serif CJK KR', serif; }
 .toc-title { text-align: center; font-size: 18pt; font-weight: 700; margin: 2mm 0 6mm 0; }
 .toc-ch { font-size: 11.5pt; font-weight: 700; margin: 2.6mm 0 0.6mm 0; }
